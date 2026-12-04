@@ -42,19 +42,19 @@ description: 구글 개발자 등록 후 스윙투앱으로 초대하는 과정(
 
 **3.사용자 초대**
 
-<figure><img src="../../.gitbook/assets/이미지 19 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/구글초대1 (3).png" alt=""><figcaption></figcaption></figure>
+
+<div align="left"><figure><img src="../../.gitbook/assets/구글초대2 (1).png" alt="" width="509"><figcaption></figcaption></figure></div>
 
 1\)화면 오른쪽 \[신규 사용자 초대]선택&#x20;
 
 2\)이메일주소: 초대할 스윙투앱 계정 " [**swing2appdev@gmail.com**](mailto:swing2appdev@gmail.com) " 입력
 
-3\)권한: 계정 권한 선택
+3\)**"이 사용자를 계정 관리자로 지정"**&#xC5D0; 체크
 
-4\)\[앱 액세스 권한: ‘관리자’ 체크&#x20;
+4\)\[사용자 초대] 선택
 
-5\)\[사용자 초대] 선택
-
-6\)\[초대 보내기] 선택, 완료됩니다.
+5\)\[초대 보내기] 선택, 완료됩니다.
 
 #### 초대 완료
 
@@ -63,26 +63,6 @@ description: 구글 개발자 등록 후 스윙투앱으로 초대하는 과정(
 그럼 스윙투앱 마켓업로드 팀에서 메일을 확인하고 초대 수락을 하게 되구요.
 
 사용자 및 권한 메뉴에서 등록된 스윙투앱 계정을 확인할 수 있습니다.&#x20;
-
-***
-
-#### <mark style="color:violet;">**💡콘솔 화면이 업데이트 되기 전 이전 화면이라면, 아래 가이드로 초대해주세요**</mark>&#x20;
-
-<figure><img src="../../.gitbook/assets/구글개발자계정 초대방법 (1).png" alt=""><figcaption></figcaption></figure>
-
-1\)사용자 및 권한 선택
-
-2\)화면 오른쪽 \[신규 사용자 초대]선택&#x20;
-
-3\)이메일주소: 초대할 스윙투앱 계정 " [**swing2appdev@gmail.com**](mailto:swing2appdev@gmail.com) " 입력
-
-4\)권한: 계정 권한 선택
-
-5\)\[앱 액세스 권한: ‘관리자’ 체크&#x20;
-
-6\)\[사용자 초대] 선택
-
-7\)\[초대 보내기] 선택, 완료됩니다.
 
 ***
 
