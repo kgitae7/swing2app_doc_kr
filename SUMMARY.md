@@ -443,6 +443,7 @@
   * [구글 개발자 계정 등록 프로세스](knowledgebase/playstore/googleprocess-1.md)
   * [플레이스토어 API36 버전 앱 업데이트 제출하기](knowledgebase/playstore/api36.md)
   * [플레이스토어 16KB 업데이트 제출하기](knowledgebase/playstore/16kb.md)
+  * [위치권한 제거 - 앱 업데이트 제출하기](knowledgebase/playstore/location-permission.md)
 * [앱스토어](knowledgebase/appstore/README.md)
   * [애플 계정 만들기](knowledgebase/appstore/accounts.md)
   * [앱스토어 애플 개발자계정 등록(개인)](knowledgebase/appstore/apple-developer.md)
