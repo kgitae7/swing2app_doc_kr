@@ -16,6 +16,14 @@
 
 2\) Developer Program 선택
 
+<mark style="color:red;">\*그런데, DUNS번호를 처음 발행한 사람이 아니라서 이메일주소가 없거나 모른다면!</mark>
+
+<mark style="color:red;">기존에 가입된 이메일이 없어도 괜찮습니다. 새로 이메일주소 기재해주세요.</mark>
+
+<mark style="color:red;">아래처럼 Contact 정보 입력 화면이 뜹니다. 항목에 답변 입력 하고 다음으로 넘어가면 동일한 절차로 DUNS 업데이트를 이용할 수 있습니다.</mark>
+
+<figure><img src="../.gitbook/assets/image (185).png" alt=""><figcaption></figcaption></figure>
+
 
 
 <figure><img src="../.gitbook/assets/던스업데이2트.png" alt=""><figcaption></figcaption></figure>
