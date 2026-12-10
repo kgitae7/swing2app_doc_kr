@@ -336,6 +336,7 @@
   * [무료버전앱(APK파일) 설치가 안된다면 확인해주세요!](appguide/appoperation/not-installed1.md)
   * [유료버전앱(APK파일) 설치가 안된다면 확인해주세요!](appguide/appoperation/not-installed2.md)
   * [유료앱 기간 종료 후 무료앱 전환방법](appguide/appoperation/freeapp-change.md)
+  * [앱 회원탈퇴](appguide/appoperation/delete.md)
   * [앱 비밀번호 찾기](appguide/appoperation/app-password.md)
   * [앱 프로필 사진 등록 및 변경하기](appguide/appoperation/appprofile-image.md)
   * [앱 회원탈퇴 후 동일 아이디 재가입 방법](appguide/appoperation/sameid-rejoin.md)
