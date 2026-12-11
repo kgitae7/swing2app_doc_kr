@@ -68,7 +68,7 @@ description: 아이폰으로 제작한 앱을 확인할 수 있는 방법입니�
 
 **\[안드로이드폰 - 미리보기 화면]**
 
-<div align="left"><img src="https://wp.swing2app.co.kr/wp-content/uploads/2018/09/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B02.png" alt="" width="563"></div>
+<div align="left"><img src="https://wp.swing2app.co.kr/wp-content/uploads/2018/09/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B02.png" alt=""></div>
 
 안드로이드폰에서는 \[앱 미리보기], \[앱 다운로드] 모두 가능하구요.
 
