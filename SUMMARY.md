@@ -326,7 +326,7 @@
 * [스윙투앱 브라우저 앱 이용방법](appguide/webappconverter.md)
 * [어플리케이션 운영](appguide/appoperation/README.md)
   * [유료앱 전환 및 스토어 업로드 신청방법](appguide/appoperation/paidversion-app.md)
-  * [미리보기 이용방법](appguide/appoperation/qrpreview.md)
+  * [앱 미리보기 이용 방법](appguide/appoperation/apppreview.md)
   * [APK파일 받기 (앱 다운)](appguide/appoperation/appinstall.md)
   * [AAB파일 받기](appguide/appoperation/aab.md)
   * [아이폰에서 일반프로토타입앱 미리보기](appguide/appoperation/iospreview.md)
