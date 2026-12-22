@@ -1,20 +1,20 @@
 ---
-description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
+description: 스윙투앱 무료버전앱 설치 기기 수 제한 가이드
 ---
 
-# 무료앱 설치 기기수 제한
+# 무료앱 설치 기기수(MAU) 제한
 
 <figure><img src="../.gitbook/assets/구분선.PNG" alt=""><figcaption></figcaption></figure>
 
 ## **1.스윙투앱 무료버전앱 이용범위**
 
-\-개인적 이용 용도(비상업적) 및 테스트 용도로만 이용 가능합니다.
+-개인적 이용 용도(비상업적) 및 테스트 용도로만 이용 가능합니다.
 
-\-앱을 설치할 수 있는 기기 수는 10개까지입니다.&#x20;
+-앱을 설치할 수 있는 기기 수는 10개까지입니다.&#x20;
 
-\-기기수가 10개 이상이 될 경우 이용 제한 및 이용 정지 등의 조치가 취해집니다.&#x20;
+-기기수가 10개 이상이 될 경우 이용 제한 및 이용 정지 등의 조치가 취해집니다.&#x20;
 
-\-무료버전앱은 상업적, 배포용도로 사용할 수 없습니다.
+-무료버전앱은 상업적, 배포용도로 사용할 수 없습니다.
 
 
 
@@ -24,21 +24,13 @@ description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
 
 1\)일반 프로토타입 앱, 푸시앱 사용자분들은 푸시 장치 관리에서 기기수 확인 가능합니다.
 
-[앱운영-푸시&회원-푸시 장치 관리](http://www.swing2app.co.kr/view/push\_device\_management) 이동&#x20;
+[앱운영-푸시&회원-푸시 장치 관리](http://www.swing2app.co.kr/view/push_device_management) 이동&#x20;
 
-<div align="left">
+<div align="left"><figure><img src="../.gitbook/assets/mau3.png" alt=""><figcaption></figcaption></figure></div>
 
-<figure><img src="../.gitbook/assets/mau3.png" alt=""><figcaption></figcaption></figure>
+2\)웹뷰앱 사용자분들은 [앱운영-서비스관리-앱 기기관리](http://www.swing2app.co.kr/view/app_device_management) 메뉴에서 확인 가능합니다.
 
-</div>
-
-2\)웹뷰앱 사용자분들은 [앱운영-서비스관리-앱 기기관리](http://www.swing2app.co.kr/view/app\_device\_management) 메뉴에서 확인 가능합니다.
-
-<div align="left">
-
-<figure><img src="../.gitbook/assets/mau4.png" alt=""><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../.gitbook/assets/mau4.png" alt=""><figcaption></figcaption></figure></div>
 
 <figure><img src="../.gitbook/assets/구분선.PNG" alt=""><figcaption></figcaption></figure>
 
@@ -46,15 +38,17 @@ description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
 
 앱 이용이 정지되며, 앱 실행시 아래와 같은 페이지가 뜨며 앱 이용이 불가해집니다.&#x20;
 
-<div align="left">
-
-<figure><img src="../.gitbook/assets/mau.png" alt=""><figcaption><p>무료앱 기기수 초과시 뜨는 메시지</p></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../.gitbook/assets/mau.png" alt=""><figcaption><p>무료앱 기기수 초과시 뜨는 메시지</p></figcaption></figure></div>
 
 앱이 삭제되는 것은 아니기 때문에 조치방법을 확인하여 해결할 수 있습니다.&#x20;
 
+{% hint style="success" %}
+월간 활성 기기 수(MAU)는 앱을 설치하여 실행한 디바이스 기기의 수를 의미합니다.&#x20;
 
+스윙투앱 무료버전은 활성 기기 수 10대까지 지원하며, 이를 초과할 경우 앱 이용이 정지됩니다.
+
+유료앱 이용권을 구매하시면 기기 수 제한 없이 앱을 이용할 수 있습니다.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/구분선.PNG" alt=""><figcaption></figcaption></figure>
 
@@ -66,11 +60,11 @@ description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
 
 이용권 구매 페이지 이동시, 제작하신 앱에 맞는 이용권 구매할 수 있습니다.&#x20;
 
-[스윙투앱 유료앱 이용권 구매 페이지](http://www.swing2app.co.kr/view/new\_product\_list\_by\_use\_term)
+[스윙투앱 유료앱 이용권 구매 페이지](http://www.swing2app.co.kr/view/new_product_list_by_use_term)
 
 \*웹뷰앱, 푸시앱 사용자분들은 '무제한' 유료앱 이용권으로 구매 가능합니다.&#x20;
 
-[웹앱 전용 무제한 이용권 구매 페이지](http://www.swing2app.co.kr/view/new\_product\_list\_by\_use\_term)
+[웹앱 전용 무제한 이용권 구매 페이지](http://www.swing2app.co.kr/view/new_product_list_by_use_term)
 
 
 
@@ -78,9 +72,9 @@ description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
 
 앱 종료 후, 재실행하면 정상 실행됩니다.
 
-\-이용권을 구매하면 앱 설치 수 제한 없이 다운 받을 수 있습니다.
+-이용권을 구매하면 앱 설치 수 제한 없이 다운 받을 수 있습니다.
 
-\-유료앱은 플레이스토어와 앱스토어에도 출시하여 배포할 수 있습니다. &#x20;
+-유료앱은 플레이스토어와 앱스토어에도 출시하여 배포할 수 있습니다. &#x20;
 
 {% hint style="success" %}
 유료앱 이용권을 구매한 앱을 스토어에 출시하여 이용하시는 것이 일반적인 방법입니다.
@@ -112,13 +106,9 @@ description: 스윙투앱 무료버전앱 설치 기기수 제한 가이드
 
 **유료앱 이용권을 구매하지 않고, 무료앱으로만 이용을 유지한다면 설치 기기수를 10개로 맞춰주세요.**&#x20;
 
-[앱운영-서비스관리-앱 기기관리](http://www.swing2app.co.kr/view/app\_device\_management)메뉴에 이동하여 등록된 사용자 기기를 '비활성화' 할 수 있습니다.&#x20;
+[앱운영-서비스관리-앱 기기관리](http://www.swing2app.co.kr/view/app_device_management)메뉴에 이동하여 등록된 사용자 기기를 '비활성화' 할 수 있습니다.&#x20;
 
-<div align="left">
-
-<figure><img src="../.gitbook/assets/mau2.png" alt=""><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../.gitbook/assets/mau2.png" alt=""><figcaption></figcaption></figure></div>
 
 \***\[비활성화] 버튼 선택**
 
